@@ -9,6 +9,7 @@
             --primary:  #000000; 
             --zz-color: #000000; 
             --le-color: #00ffff; 
+            --xl-color: #00ffff; 
 			--df-color: #ffff00; 			
             --pa-color: #ff7f50; 
             --si-color: #ffd700; 
@@ -85,6 +86,7 @@
 
         .btn-zz { background: #f0f8ff;  } 
         .btn-le { background: #d8f0f2; color: #000000; } 
+        .btn-xl { background: #d8f0f2; color: #000000; } 
 		.btn-df { background: #d8f0f2; color: #000000; } 	
         .btn-pa { background: #d8f0f2; color: #000000; }
 		.btn-so { background: #d8f0f2; color: #000000; }
@@ -92,6 +94,7 @@
 
         .btn-zz.active { background: var(--zz-color); }
         .btn-le.active { background: #00ffff; color: #ff0000;}
+        .btn-xl.active { background: #00ffff; color: #ff0000;}
 		.btn-df.active { background: #00ffff; color: #ff0000;}
         .btn-pa.active { background: #00ffff; color: #ff0000; }		
 		.btn-so.active { background: #00ffff; color: #ff0000; }
@@ -223,6 +226,7 @@
 
 <div class="main-nav">
     <button class="tab-btn btn-le active" onclick="showArea('le', this)">Lezioni</button>
+    <button class="tab-btn btn-xl" onclick="showArea('xl', this)">Lezioni Estese</button>
     <button class="tab-btn btn-pa" onclick="showArea('pa', this)">Panieri</button>
     <button class="tab-btn btn-df" onclick="showArea('df', this)">Docsity AI frazionato</button>
     <button class="tab-btn btn-so" onclick="showArea('so', this)">Simulazione con domande sempre nello stesso ordine</button>
@@ -309,6 +313,68 @@
 			<li class="section-item test-completo" onclick="loadForm('https://forms.gle/mdd15WD5LBUupnGMA', this)">Test completo (125 domande)</li>
         </ul>	 
     </div>
+
+    <!-- SEZIONE LEZIONI ESTESE -->
+    <div id="xl" class="sidebar active">
+        <div class="sub-area-title" onclick="toggleAccordion('xlmed07-singole')">Med/07 - Lezioni singole estese <span>▼</span></div>
+        <ul id="xlmed07-singole" class="section-list-toggle">
+            <li class="section-item" onclick="loadForm('https://forms.gle/GmNcvvHpEiVwsrEg8', this)">L01 - Introduzione alla microbiologia (56 Domande)</li>
+            <li class="section-item" onclick="loadForm('', this)">L02 - I batteri (XX Domande)</li>
+            <li class="section-item" onclick="loadForm('', this)">L03 - Strutture superficiali dei batteri (XX Domande)</li>
+            <li class="section-item" onclick="loadForm('', this)">L04 - La crescita microbica (XX Domande)</li>
+            <li class="section-item" onclick="loadForm('', this)">L05 - Patogenicità microbica (XX Domande)</li>
+            <li class="section-item" onclick="loadForm('', this)">L06 - Farmaci antibatterici (XX Domande)</li>
+            <li class="section-item" onclick="loadForm('', this)">L07 - Principali batteri patogeni per l'uomo (XX Domande)</li>
+            <li class="section-item" onclick="loadForm('', this)">L08 - I virus (XX Domande)</li>
+            <li class="section-item" onclick="loadForm('', this)">L09 - Virus patogeni per l'uomo. Prima parte (XX Domande)</li>
+            <li class="section-item" onclick="loadForm('', this)">L10 - Virus patogeni per l'uomo. Seconda parte (XX Domande)</li>
+            <li class="section-item" onclick="loadForm('', this)">L11 - Patogenesi delle infezioni virali (XX Domande)</li>
+            <li class="section-item" onclick="loadForm('', this)">L12 - Farmaci antivirali (XX Domande)</li>
+            <li class="section-item" onclick="loadForm('', this)">L13 - Sterilizzazione e disinfezione (xx Domande)</li>
+            <li class="section-item" onclick="loadForm('', this)">L14 - Immunità innata (xx Domande)</li>
+            <li class="section-item" onclick="loadForm('', this)">L15 - Immunità adattativa (xx Domande)</li>
+            <li class="section-item" onclick="loadForm('', this)">L16 - I miceti (xx Domande)</li>
+            <li class="section-item" onclick="loadForm('', this)">L17 - I parassiti (xx Domande)</li>
+            <li class="section-item" onclick="loadForm('', this)">L18 - Il microbiota intestinale (xx Domande)</li>
+            <li class="section-item" onclick="loadForm('', this)">L19 - Microbiota e immunità (xx Domande)</li>
+            <li class="section-item" onclick="loadForm('', this)">L20 - Disbiosi (xx Domande)</li>
+            <li class="section-item" onclick="loadForm('', this)">L21 - Microbiota, stato di salute e malattia (xx Domande)</li>
+            <li class="section-item" onclick="loadForm('', this)">L22 - Probiotici e prebiotici 1 (xx Domande)</li>
+            <li class="section-item" onclick="loadForm('', this)">L23 - Probiotici e prebiotici 2 (xx Domande)</li>
+        </ul>
+
+        <div class="sub-area-title" onclick="toggleAccordion('xlbio10-singole')">Bio/10 - Lezioni singole <span>▼</span></div>
+        <ul id="xlbio10-singole" class="section-list-toggle">
+            <li class="section-item" onclick="loadForm('', this)">L01 - L'invecchiamento. Concetti Generali (xx Domande)</li>
+            <li class="section-item" onclick="loadForm('', this)">L02 - Le basi evolutive dell'invecchiamento (xx Domande)</li>
+            <li class="section-item" onclick="loadForm('', this)">L03 - Le basi molecolari dell'invecchiamento (xx Domande)</li>
+            <li class="section-item" onclick="loadForm('', this)">L04 - I ROS (xx Domande)</li>
+            <li class="section-item" onclick="loadForm('', this)">L05 - Il Danno ossidativo (xx Domande)</li>
+            <li class="section-item" onclick="loadForm('', this)">L06 - Le difese antiossidanti (xx Domande)</li>
+            <li class="section-item" onclick="loadForm('', this)">L07 - Effetti dei ROS su apparato muscolo scheletrico e segnalazione redox (xx Domande)</li>
+            <li class="section-item" onclick="loadForm('', this)">L08 - Metabolismo - Catabolismo (xx Domande)</li>
+            <li class="section-item" onclick="loadForm('', this)">L09 - Metabolismo - Anabolismo (xx Domande)</li>
+            <li class="section-item" onclick="loadForm('', this)">L10 - I regolatori del metabolismo 1 (xx Domande)</li>
+            <li class="section-item" onclick="loadForm('', this)">L11 - I regolatori del metabolismo 2 (xx Domande)</li>
+            <li class="section-item" onclick="loadForm('', this)">L12 - Il NAD (xx Domande)</li>
+            <li class="section-item" onclick="loadForm('', this)">L13 - Mitocondri, metabolismo, invecchiamento (xx Domande)</li>
+            <li class="section-item" onclick="loadForm('', this)">L14 - Proteostasi 1 (xx Domande)</li>
+            <li class="section-item" onclick="loadForm('', this)">L15 - Proteostasi 2 (xx Domande)</li>
+            <li class="section-item" onclick="loadForm('', this)">**L16 - Proteostasi, senescenza, invecchiamento</li>
+            <li class="section-item" onclick="loadForm('', this)">**L17 - Effetti dell'esercizio fisico sullo stress ossidativo</li>
+            <li class="section-item" onclick="loadForm('', this)">**L18 - Adattamenti metabolici all'esercizio fisico 1</li>
+            <li class="section-item" onclick="loadForm('', this)">**L19 - Adattamenti metabolici all'esercizio fisico 2</li>
+            <li class="section-item" onclick="loadForm('', this)">**L20 - Effetti dell' esercizio fisico sull'autofagia</li>
+            <li class="section-item" onclick="loadForm('', this)">**L21 - Esercizio fisico ed eserchine</li>
+            <li class="section-item" onclick="loadForm('', this)">**L22 - Mimetici dell'esercizio fisico e della restrizione calorica</li>
+            <li class="section-item" onclick="loadForm('', this)">**L23 - Approcci "omici" per il benessere e lo sport</li>
+            <li class="section-item" onclick="loadForm('', this)">**L24 - Le cellule staminali</li>
+            <li class="section-item" onclick="loadForm('', this)">**L25 - Terapia genica e editing genetico</li>
+        </ul>	
+
+
+    </div>
+
 
 	<!-- SEZIONE PANIERI -->
 	<div id="pa" class="sidebar">
