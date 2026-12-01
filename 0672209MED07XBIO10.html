@@ -372,109 +372,69 @@
     <div id="xl" class="sidebar">
         <div class="sub-area-title" onclick="toggleAccordion('xlmed07-singole')">Med/07 - Lezioni singole estese <span>▼</span></div>
         <ul id="xlmed07-singole" class="section-list-toggle">
-		    <li class="section-item" onclick="loadForm('https://forms.gle/GmNcvvHpEiVwsrEg8', this)">L01 - Introduzione alla microbiologia (56 Domande)</li>
 			
+            <!-- L01 CON ULTERIORE SOTTOMENÙ -->
+            <li>
+                <div class="sub-lesson-title" onclick="toggleSubAccordion('L01-ESTESE')">
+                    <span>01 - Batteri (47 Domande)</span>
+                    <span>▾</span>
+                </div>
+                <ul id="L01-ESTESE" class="sub-section-list">
+                    <li class="sub-section-item" onclick="loadForm('https://forms.gle/cPRyEjgUTFJRWkgB9', this)">Parte 1 - 30 Domande</li>
+                    <li class="sub-section-item" onclick="loadForm('https://forms.gle/hFP7cw2YT1A1r8c49', this)">Parte 2 - 17 Domande</li>
+                </ul>
+            </li>
+
             <!-- L02 CON ULTERIORE SOTTOMENÙ -->
             <li>
                 <div class="sub-lesson-title" onclick="toggleSubAccordion('L02-ESTESE')">
-                    <span>L02 - I batteri (90 Domande)</span>
+                    <span>02 - Crescita Micorbica (34 Domande)</span>
                     <span>▾</span>
                 </div>
                 <ul id="L02-ESTESE" class="sub-section-list">
-                    <li class="sub-section-item" onclick="loadForm('https://forms.gle/rvPuvmm1zmYF34MeA', this)">Parte 1 - 45 Domande</li>
-                    <li class="sub-section-item" onclick="loadForm('https://forms.gle/LamiqSH1YeWoZU766', this)">Parte 2 - 45 Domande</li>
+                    <li class="sub-section-item" onclick="loadForm('https://forms.gle/QBJuws8UN6ezXv817', this)">Parte 1 - 34 Domande</li>
+
                 </ul>
             </li>
-
-
-
+			
             <!-- L03 CON ULTERIORE SOTTOMENÙ -->
             <li>
                 <div class="sub-lesson-title" onclick="toggleSubAccordion('L03-ESTESE')">
-                    <span>L03 - Strutture superficiali dei batteri (86 Domande)</span>
+                    <span>03 - PATOGENICITA' MICROBICA (21 Domande)</span>
                     <span>▾</span>
                 </div>
                 <ul id="L03-ESTESE" class="sub-section-list">
-                    <li class="sub-section-item" onclick="loadForm('https://forms.gle/M4ZbbbE3wkeVYbJR9', this)">Parte 1 - 43 Domande</li>
-                    <li class="sub-section-item" onclick="loadForm('https://forms.gle/tecAviBqMvk81mRSA', this)">Parte 2 - 43 Domande</li>
+                    <li class="sub-section-item" onclick="loadForm('https://forms.gle/MNNDEhuhCrdLu7Zm8', this)">Parte 1 - 21 Domande</li>
                 </ul>
             </li>
 
-
-            <!-- L04 CON ULTERIORE SOTTOMENÙ -->
+            <!-- LXX CON ULTERIORE SOTTOMENÙ -->
             <li>
                 <div class="sub-lesson-title" onclick="toggleSubAccordion('L04-ESTESE')">
-                    <span>L04 - La crescita microbica (57 Domande)</span>
+                    <span>04 - FARMACI ANTIBATTERICI (45 Domande)</span>
                     <span>▾</span>
                 </div>
                 <ul id="L04-ESTESE" class="sub-section-list">
-                    <li class="sub-section-item" onclick="loadForm('https://forms.gle/DcvvnTAQ7D6nnGNG8', this)">Parte 1 - 28 Domande</li>
-                    <li class="sub-section-item" onclick="loadForm('https://forms.gle/bw7W3TfrNPeCgB2z8', this)">Parte 2 - 29 Domande</li>
+                    <li class="sub-section-item" onclick="loadForm('https://forms.gle/HqmwnnXmxmdJMTG77', this)">Parte 1 - 23 Domande</li>
+                    <li class="sub-section-item" onclick="loadForm('https://forms.gle/9DfATfSPANrnjEBr8', this)">Parte 2 - 22 Domande</li>
                 </ul>
             </li>
-
-
-            <!-- L05 CON ULTERIORE SOTTOMENÙ -->
+			
+            <!-- LXX CON ULTERIORE SOTTOMENÙ -->
+			<!--
             <li>
-                <div class="sub-lesson-title" onclick="toggleSubAccordion('L05-ESTESE')">
-                    <span>L05 - Patogenicità microbica (72 Domande)</span>
+                <div class="sub-lesson-title" onclick="toggleSubAccordion('LXX-ESTESE')">
+                    <span>--- TITOLO --- (XX Domande)</span>
                     <span>▾</span>
                 </div>
-                <ul id="L05-ESTESE" class="sub-section-list">
-                    <li class="sub-section-item" onclick="loadForm('https://forms.gle/Hoy4sVXW7a61kqZk7', this)">Parte 1 - 36 Domande</li>
-                    <li class="sub-section-item" onclick="loadForm('https://forms.gle/5vbmjLVz2E3iz2qd8', this)">Parte 2 - 36 Domande</li>
+                <ul id="LXX-ESTESE" class="sub-section-list">
+                    <li class="sub-section-item" onclick="loadForm('', this)">Parte 1 - XX Domande</li>
+                    <li class="sub-section-item" onclick="loadForm('', this)">Parte 2 - XX Domande</li>
                 </ul>
             </li>
+			-->
+			
 
-
-
-            <li class="section-item" onclick="loadForm('', this)">L06 - Farmaci antibatterici (XX Domande)</li>
-            <li class="section-item" onclick="loadForm('', this)">L07 - Principali batteri patogeni per l'uomo (XX Domande)</li>
-            <li class="section-item" onclick="loadForm('', this)">L08 - I virus (XX Domande)</li>
-            <li class="section-item" onclick="loadForm('', this)">L09 - Virus patogeni per l'uomo. Prima parte (XX Domande)</li>
-            <li class="section-item" onclick="loadForm('', this)">L10 - Virus patogeni per l'uomo. Seconda parte (XX Domande)</li>
-            <li class="section-item" onclick="loadForm('', this)">L11 - Patogenesi delle infezioni virali (XX Domande)</li>
-            <li class="section-item" onclick="loadForm('', this)">L12 - Farmaci antivirali (XX Domande)</li>
-            <li class="section-item" onclick="loadForm('', this)">L13 - Sterilizzazione e disinfezione (xx Domande)</li>
-            <li class="section-item" onclick="loadForm('', this)">L14 - Immunità innata (xx Domande)</li>
-            <li class="section-item" onclick="loadForm('', this)">L15 - Immunità adattativa (xx Domande)</li>
-            <li class="section-item" onclick="loadForm('', this)">L16 - I miceti (xx Domande)</li>
-            <li class="section-item" onclick="loadForm('', this)">L17 - I parassiti (xx Domande)</li>
-            <li class="section-item" onclick="loadForm('', this)">L18 - Il microbiota intestinale (xx Domande)</li>
-            <li class="section-item" onclick="loadForm('', this)">L19 - Microbiota e immunità (xx Domande)</li>
-            <li class="section-item" onclick="loadForm('', this)">L20 - Disbiosi (xx Domande)</li>
-            <li class="section-item" onclick="loadForm('', this)">L21 - Microbiota, stato di salute e malattia (xx Domande)</li>
-            <li class="section-item" onclick="loadForm('', this)">L22 - Probiotici e prebiotici 1 (xx Domande)</li>
-            <li class="section-item" onclick="loadForm('', this)">L23 - Probiotici e prebiotici 2 (xx Domande)</li>
-        </ul>
-
-        <div class="sub-area-title" onclick="toggleAccordion('xlbio10-singole')">Bio/10 - Lezioni singole estese  <span>▼</span></div>
-        <ul id="xlbio10-singole" class="section-list-toggle">
-            <li class="section-item" onclick="loadForm('', this)">L01 - L'invecchiamento. Concetti Generali (xx Domande)</li>
-            <li class="section-item" onclick="loadForm('', this)">L02 - Le basi evolutive dell'invecchiamento (xx Domande)</li>
-            <li class="section-item" onclick="loadForm('', this)">L03 - Le basi molecolari dell'invecchiamento (xx Domande)</li>
-            <li class="section-item" onclick="loadForm('', this)">L04 - I ROS (xx Domande)</li>
-            <li class="section-item" onclick="loadForm('', this)">L05 - Il Danno ossidativo (xx Domande)</li>
-            <li class="section-item" onclick="loadForm('', this)">L06 - Le difese antiossidanti (xx Domande)</li>
-            <li class="section-item" onclick="loadForm('', this)">L07 - Effetti dei ROS su apparato muscolo scheletrico e segnalazione redox (xx Domande)</li>
-            <li class="section-item" onclick="loadForm('', this)">L08 - Metabolismo - Catabolismo (xx Domande)</li>
-            <li class="section-item" onclick="loadForm('', this)">L09 - Metabolismo - Anabolismo (xx Domande)</li>
-            <li class="section-item" onclick="loadForm('', this)">L10 - I regolatori del metabolismo 1 (xx Domande)</li>
-            <li class="section-item" onclick="loadForm('', this)">L11 - I regolatori del metabolismo 2 (xx Domande)</li>
-            <li class="section-item" onclick="loadForm('', this)">L12 - Il NAD (xx Domande)</li>
-            <li class="section-item" onclick="loadForm('', this)">L13 - Mitocondri, metabolismo, invecchiamento (xx Domande)</li>
-            <li class="section-item" onclick="loadForm('', this)">L14 - Proteostasi 1 (xx Domande)</li>
-            <li class="section-item" onclick="loadForm('', this)">L15 - Proteostasi 2 (xx Domande)</li>
-            <li class="section-item" onclick="loadForm('', this)">**L16 - Proteostasi, senescenza, invecchiamento</li>
-            <li class="section-item" onclick="loadForm('', this)">**L17 - Effetti dell'esercizio fisico sullo stress ossidativo</li>
-            <li class="section-item" onclick="loadForm('', this)">**L18 - Adattamenti metabolici all'esercizio fisico 1</li>
-            <li class="section-item" onclick="loadForm('', this)">**L19 - Adattamenti metabolici all'esercizio fisico 2</li>
-            <li class="section-item" onclick="loadForm('', this)">**L20 - Effetti dell' esercizio fisico sull'autofagia</li>
-            <li class="section-item" onclick="loadForm('', this)">**L21 - Esercizio fisico ed eserchine</li>
-            <li class="section-item" onclick="loadForm('', this)">**L22 - Mimetici dell'esercizio fisico e della restrizione calorica</li>
-            <li class="section-item" onclick="loadForm('', this)">**L23 - Approcci "omici" per il benessere e lo sport</li>
-            <li class="section-item" onclick="loadForm('', this)">**L24 - Le cellule staminali</li>
-            <li class="section-item" onclick="loadForm('', this)">**L25 - Terapia genica e editing genetico</li>
         </ul>	
     </div>
 
